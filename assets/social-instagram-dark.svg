@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="158" height="52" viewBox="0 0 158 52">
+  <style>.mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }</style>
+  <rect width="158" height="52" rx="10" fill="#0d0f14" stroke="#1f232c" stroke-width="1"/>
+  <rect x="16" y="16" width="20" height="20" rx="5" fill="#ff3b47"/>
+  <text x="26" y="30" text-anchor="middle" font-size="10" font-weight="800" fill="#09090b" class="mono">IG</text>
+  <text x="46" y="31" font-size="13" font-weight="600" fill="#f4f4f5" class="mono">Instagram</text>
+</svg>

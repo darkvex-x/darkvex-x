@@ -1,76 +1,139 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a2e&height=300&section=header&text=darkvex-x&fontSize=90&fontColor=8b5cf6&animation=twinkling&fontAlignY=38&desc=ghost%20in%20the%20code%20%F0%9F%91%BB&descAlignY=51&descAlign=62" alt="header banner" />
-
-<!-- Typing Animation -->
-<a href="https://github.com/darkvex-x">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=435&lines=ghost+in+the+code+%F0%9F%91%BB;Full+Stack+Developer+in+training;CS+%40+Kalvium" alt="Typing SVG" />
-</a>
-
-</div>
-
----
-
-### 👻 About Me
-
-I am Elayaraja, a CS student at Kalvium, India. Operating from the shadows to build modern, dynamic, and aesthetic web experiences. 
-- 🔭 Currently building: **Logix**, **Digi-Moi**
-- 🌱 Currently learning: **Next.js, Advanced TypeScript, System Design**
-- ⚡ Fun fact: I am the *ghost in the code*.
-
-<div align="center">
-
-### 💻 Tech Stack
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,nodejs,express,mongodb,git,github,vscode,linux&theme=dark" alt="Skills" />
-</a>
-
-<br>
-
-### 📊 GitHub Stats
-
-<a href="https://github.com/darkvex-x">
-  <img src="https://github-readme-stats.vercel.app/api?username=darkvex-x&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0f&title_color=8b5cf6&icon_color=8b5cf6" height="195" alt="GitHub Stats" />
-</a>
-<a href="https://github.com/darkvex-x">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=darkvex-x&theme=dark&hide_border=true&background=0a0a0f&ring=8b5cf6&fire=8b5cf6&currStreakLabel=8b5cf6" height="195" alt="GitHub Streak" />
-</a>
-
-<br>
-
-### 🏆 Trophies
-
-<a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=darkvex-x&theme=radical&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
-</a>
-
-<br>
-
-### 🐍 Contribution Grid Snake
-
-<!-- The snake SVG is generated automatically by a GitHub Action -->
+<!-- Hero: Pixelated Avatar + Animated Block Name -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/darkvex-x/darkvex-x/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/darkvex-x/darkvex-x/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/darkvex-x/darkvex-x/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img alt="Elayaraja (darkvex-x) Hero" src="./assets/hero-dark.svg" width="840">
 </picture>
 
-<br>
+<br/>
 
-### 🌐 Connect with me
+<!-- About: git log --graph -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg">
+  <img alt="About git log" src="./assets/about-dark.svg" width="840">
+</picture>
 
-[![Portfolio](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://elayaraja-portfolio-2026.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/elayaraja-g)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/dude_8x.e)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/BugHunter_07/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:elayaraja.g.s.140@kalvium.community)
+<br/>
 
-<br>
-<br>
+<!-- Tech Stack -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <img alt="Tech Stack" src="./assets/stack-dark.svg" width="840">
+</picture>
 
-<!-- Visitor Badge -->
-<img src="https://komarev.com/ghpvc/?username=darkvex-x&color=8b5cf6&style=flat-square&label=PROFILE+VIEWS" alt="Visitor Count" />
+<br/>
+
+<!-- Stats + Languages (Side by Side) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img alt="GitHub Stats" src="./assets/stats-dark.svg" width="416">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/languages-light.svg">
+  <img alt="Languages" src="./assets/languages-dark.svg" width="416">
+</picture>
+
+<br/>
+
+<!-- Contribution Streak Heatmap -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/streak-light.svg">
+  <img alt="Contribution Streak" src="./assets/streak-dark.svg" width="840">
+</picture>
+
+<br/>
+
+<!-- Pinned Projects Header -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects-header-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-header-light.svg">
+  <img alt="Pinned Projects" src="./assets/projects-header-dark.svg" width="840">
+</picture>
+
+<!-- Pinned Projects Grid (Clickable) -->
+<a href="https://github.com/darkvex-x/Digi-Moi">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-1-light.svg">
+    <img alt="Digi-Moi" src="./assets/project-1-dark.svg" width="416">
+  </picture>
+</a>
+<a href="https://github.com/darkvex-x/Elayaraja_Portfolio">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-2-light.svg">
+    <img alt="Elayaraja_Portfolio" src="./assets/project-2-dark.svg" width="416">
+  </picture>
+</a>
+
+<a href="https://github.com/darkvex-x/grounded-ask-mini-project">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-3-light.svg">
+    <img alt="grounded-ask-mini-project" src="./assets/project-3-dark.svg" width="416">
+  </picture>
+</a>
+<a href="https://github.com/darkvex-x/threadbase-chat-starter">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/project-4-light.svg">
+    <img alt="threadbase-chat-starter" src="./assets/project-4-dark.svg" width="416">
+  </picture>
+</a>
+
+<br/>
+
+<!-- Social Links (Clickable) -->
+<a href="https://elayaraja-portfolio-2026.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social-portfolio-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social-portfolio-light.svg">
+    <img alt="Portfolio" src="./assets/social-portfolio-dark.svg" width="160">
+  </picture>
+</a>
+<a href="https://github.com/darkvex-x">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social-github-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social-github-light.svg">
+    <img alt="GitHub" src="./assets/social-github-dark.svg" width="160">
+  </picture>
+</a>
+<a href="https://www.linkedin.com/in/elayaraja-g">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social-linkedin-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social-linkedin-light.svg">
+    <img alt="LinkedIn" src="./assets/social-linkedin-dark.svg" width="160">
+  </picture>
+</a>
+<a href="https://www.instagram.com/dude_8x.e/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social-instagram-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social-instagram-light.svg">
+    <img alt="Instagram" src="./assets/social-instagram-dark.svg" width="160">
+  </picture>
+</a>
+<a href="mailto:elayaraja.g.s.140@kalvium.community">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/social-email-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/social-email-light.svg">
+    <img alt="Email" src="./assets/social-email-dark.svg" width="160">
+  </picture>
+</a>
+
+<br/>
+
+<!-- Footer -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+  <img alt="git push origin main" src="./assets/footer-dark.svg" width="840">
+</picture>
 
 </div>

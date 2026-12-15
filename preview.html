@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>darkvex-x — GitHub Profile README Preview</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #09090b; color: #f4f4f5; padding: 24px; }
+    .controls { max-width: 840px; margin: 0 auto 20px; display: flex; justify-content: space-between; align-items: center; }
+    button { background: #dc2626; color: #fff; border: 0; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    .wrap { max-width: 840px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .row { display: flex; gap: 8px; justify-content: space-between; }
+    img { display: block; max-width: 100%; height: auto; }
+    body.light { background: #ffffff; color: #0f172a; }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <strong>darkvex-x / README.md Preview</strong>
+    <button onclick="toggleTheme()">Toggle Dark / Light Mode</button>
+  </div>
+  <div class="wrap" id="app"></div>
+  <script>
+    let theme = "dark";
+    function render() {
+      const app = document.getElementById("app");
+      app.innerHTML = `
+        <img src="./assets/hero-${theme}.svg" />
+        <img src="./assets/about-${theme}.svg" />
+        <img src="./assets/stack-${theme}.svg" />
+        <div class="row">
+          <img src="./assets/stats-${theme}.svg" style="width:416px" />
+          <img src="./assets/languages-${theme}.svg" style="width:416px" />
+        </div>
+        <img src="./assets/streak-${theme}.svg" />
+        <img src="./assets/projects-header-${theme}.svg" />
+        <div class="row">
+          <img src="./assets/project-1-${theme}.svg" style="width:416px" />
+          <img src="./assets/project-2-${theme}.svg" style="width:416px" />
+        </div>
+        <div class="row">
+          <img src="./assets/project-3-${theme}.svg" style="width:416px" />
+          <img src="./assets/project-4-${theme}.svg" style="width:416px" />
+        </div>
+        <div class="row">
+          <img src="./assets/social-portfolio-${theme}.svg" style="width:160px" />
+          <img src="./assets/social-github-${theme}.svg" style="width:160px" />
+          <img src="./assets/social-linkedin-${theme}.svg" style="width:160px" />
+          <img src="./assets/social-instagram-${theme}.svg" style="width:160px" />
+          <img src="./assets/social-email-${theme}.svg" style="width:160px" />
+        </div>
+        <img src="./assets/footer-${theme}.svg" />
+      `;
+    }
+    function toggleTheme() {
+      theme = theme === "dark" ? "light" : "dark";
+      document.body.classList.toggle("light", theme === "light");
+      render();
+    }
+    render();
+  </script>
+</body>
+</html>

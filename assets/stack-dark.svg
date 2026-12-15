@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="236" viewBox="0 0 840 236">
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .tile { opacity: 0; animation: pop 0.4s ease forwards; }
+    @keyframes pop {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <rect width="840" height="236" rx="12" fill="#0d0f14" stroke="#1f232c" stroke-width="1"/>
+  <rect x="24" y="20" width="10" height="10" rx="2" fill="#ff3b47"/>
+  <text x="42" y="29" font-size="13" font-weight="700" fill="#f4f4f5" class="mono">stack  <tspan fill="#6b7280" font-weight="400">ls ~/stack | wc -l 16</tspan></text>
+  <line x1="24" y1="42" x2="816" y2="42" stroke="#1f232c" stroke-width="1"/>
+  <g class="tile" style="animation-delay:0.10s">
+        <rect x="24" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="50" y="70" width="36" height="32" rx="7" fill="#facc15"/>
+        <text x="68" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#09090b" class="mono">JS</text>
+        <text x="68" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">JavaScript</text>
+      </g>
+<g class="tile" style="animation-delay:0.14s">
+        <rect x="124" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="150" y="70" width="36" height="32" rx="7" fill="#3178c6"/>
+        <text x="168" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">TS</text>
+        <text x="168" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">TypeScript</text>
+      </g>
+<g class="tile" style="animation-delay:0.18s">
+        <rect x="224" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="250" y="70" width="36" height="32" rx="7" fill="#38bdf8"/>
+        <text x="268" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#09090b" class="mono">Re</text>
+        <text x="268" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">React</text>
+      </g>
+<g class="tile" style="animation-delay:0.22s">
+        <rect x="324" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="350" y="70" width="36" height="32" rx="7" fill="#18181b"/>
+        <text x="368" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">NX</text>
+        <text x="368" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Next.js</text>
+      </g>
+<g class="tile" style="animation-delay:0.26s">
+        <rect x="424" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="450" y="70" width="36" height="32" rx="7" fill="#22c55e"/>
+        <text x="468" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#09090b" class="mono">No</text>
+        <text x="468" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Node.js</text>
+      </g>
+<g class="tile" style="animation-delay:0.30s">
+        <rect x="524" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="550" y="70" width="36" height="32" rx="7" fill="#ef4444"/>
+        <text x="568" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">Ex</text>
+        <text x="568" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Express</text>
+      </g>
+<g class="tile" style="animation-delay:0.34s">
+        <rect x="624" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="650" y="70" width="36" height="32" rx="7" fill="#06b6d4"/>
+        <text x="668" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#09090b" class="mono">TW</text>
+        <text x="668" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Tailwind</text>
+      </g>
+<g class="tile" style="animation-delay:0.38s">
+        <rect x="724" y="58" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="750" y="70" width="36" height="32" rx="7" fill="#eab308"/>
+        <text x="768" y="91" text-anchor="middle" font-size="13" font-weight="800" fill="#09090b" class="mono">Vi</text>
+        <text x="768" y="118" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Vite</text>
+      </g>
+<g class="tile" style="animation-delay:0.42s">
+        <rect x="24" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="50" y="156" width="36" height="32" rx="7" fill="#3b82f6"/>
+        <text x="68" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">PG</text>
+        <text x="68" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Postgres</text>
+      </g>
+<g class="tile" style="animation-delay:0.46s">
+        <rect x="124" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="150" y="156" width="36" height="32" rx="7" fill="#16a34a"/>
+        <text x="168" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">MG</text>
+        <text x="168" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">MongoDB</text>
+      </g>
+<g class="tile" style="animation-delay:0.50s">
+        <rect x="224" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="250" y="156" width="36" height="32" rx="7" fill="#0284c7"/>
+        <text x="268" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">DK</text>
+        <text x="268" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Docker</text>
+      </g>
+<g class="tile" style="animation-delay:0.54s">
+        <rect x="324" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="350" y="156" width="36" height="32" rx="7" fill="#dc2626"/>
+        <text x="368" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">IO</text>
+        <text x="368" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Socket.io</text>
+      </g>
+<g class="tile" style="animation-delay:0.58s">
+        <rect x="424" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="450" y="156" width="36" height="32" rx="7" fill="#f97316"/>
+        <text x="468" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">GT</text>
+        <text x="468" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Git</text>
+      </g>
+<g class="tile" style="animation-delay:0.62s">
+        <rect x="524" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="550" y="156" width="36" height="32" rx="7" fill="#334155"/>
+        <text x="568" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">GH</text>
+        <text x="568" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">GitHub</text>
+      </g>
+<g class="tile" style="animation-delay:0.66s">
+        <rect x="624" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="650" y="156" width="36" height="32" rx="7" fill="#0f172a"/>
+        <text x="668" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">VC</text>
+        <text x="668" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">Vercel</text>
+      </g>
+<g class="tile" style="animation-delay:0.70s">
+        <rect x="724" y="144" width="88" height="74" rx="10" fill="#13161f" stroke="#232836" stroke-width="1"/>
+        <rect x="750" y="156" width="36" height="32" rx="7" fill="#2563eb"/>
+        <text x="768" y="177" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff" class="mono">VS</text>
+        <text x="768" y="204" text-anchor="middle" font-size="11" fill="#9ca3af" class="sans">VS Code</text>
+      </g>
+</svg>
