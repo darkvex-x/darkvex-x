@@ -166,14 +166,32 @@ async function loadGitHubData() {
 
   try {
     const user = await fetchJson(`https://api.github.com/users/${USERNAME}`);
-    const repos = await fetchJson(
-      `https://api.github.com/users/${USERNAME}/repos?per_page=100&sort=updated`
-    );
+    const repos = [];
+    for (let page = 1; page <= 5; page++) {
+      const batch = await fetchJson(
+        `https://api.github.com/users/${USERNAME}/repos?per_page=100&sort=updated&page=${page}`
+      );
+      repos.push(...batch);
+      if (batch.length < 100) break;
+    }
     const ownRepos = repos.filter((r) => !r.fork);
-    const totalStars = ownRepos.reduce(
+    const totalStars = repos.reduce(
       (sum, r) => sum + (r.stargazers_count || 0),
       0
     );
+
+    let prs = fallback.prs;
+    let issues = fallback.issues;
+    try {
+      const [prRes, issueRes] = await Promise.all([
+        fetchJson(`https://api.github.com/search/issues?q=author:${USERNAME}+type:pr&per_page=1`),
+        fetchJson(`https://api.github.com/search/issues?q=author:${USERNAME}+type:issue&per_page=1`),
+      ]);
+      prs = prRes.total_count ?? prs;
+      issues = issueRes.total_count ?? issues;
+    } catch {
+      // keep fallback if search API rate-limited
+    }
 
     const langCounts = {};
     for (const r of ownRepos) {
@@ -271,6 +289,8 @@ async function loadGitHubData() {
       location: user.location || fallback.location,
       publicRepos: user.public_repos ?? fallback.publicRepos,
       totalStars,
+      prs,
+      issues,
       totalContribs,
       currentStreak: streaks ? streaks.current : fallback.currentStreak,
       longestStreak: streaks ? streaks.longest : fallback.longestStreak,
@@ -504,12 +524,17 @@ function buildStatsSvg(themeName, data) {
   const W = 412;
   const H = 248;
 
+  const scaleBlocks = (val, maxVal) => {
+    if (val <= 0) return 0;
+    return Math.max(1, Math.min(7, Math.round((val / maxVal) * 7)));
+  };
+
   const metrics = [
     { label: "contribs", val: data.totalContribs.toLocaleString(), blocks: 7, color: t.redBright },
-    { label: "repos", val: String(data.publicRepos), blocks: 6, color: t.yellow },
-    { label: "PRs", val: String(data.prs), blocks: 4, color: t.blue },
-    { label: "issues", val: String(data.issues), blocks: 3, color: t.red[3] },
-    { label: "stars", val: String(data.totalStars), blocks: 2, color: t.yellow },
+    { label: "PRs", val: String(data.prs), blocks: scaleBlocks(data.prs, Math.max(data.prs, data.publicRepos, 60)), color: t.blue },
+    { label: "repos", val: String(data.publicRepos), blocks: scaleBlocks(data.publicRepos, Math.max(data.prs, data.publicRepos, 60)), color: t.yellow },
+    { label: "issues", val: String(data.issues), blocks: scaleBlocks(data.issues, 20), color: t.red[3] },
+    { label: "stars", val: String(data.totalStars), blocks: scaleBlocks(data.totalStars, 10), color: t.yellow },
   ];
 
   const maxBlocks = 7;

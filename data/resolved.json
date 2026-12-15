@@ -9,27 +9,27 @@
     "totalContribs": 2199,
     "currentStreak": 0,
     "longestStreak": 50,
-    "prs": 28,
-    "issues": 14,
+    "prs": 54,
+    "issues": 0,
     "languages": [
       {
         "name": "JavaScript",
-        "pct": 61,
+        "pct": 65,
         "colorKey": "yellow"
       },
       {
         "name": "TypeScript",
-        "pct": 23,
+        "pct": 21,
         "colorKey": "blue"
       },
       {
         "name": "HTML",
-        "pct": 8,
+        "pct": 7,
         "colorKey": "redBright"
       },
       {
         "name": "CSS",
-        "pct": 8,
+        "pct": 7,
         "colorKey": "blue"
       }
     ],
