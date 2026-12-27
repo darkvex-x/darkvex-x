@@ -20,7 +20,7 @@
       </g>
 <g>
         <rect x="180" y="188" width="54" height="14" rx="3" fill="#d97706" class="sq" style="animation-delay:0.31s"/><rect x="180" y="170" width="54" height="14" rx="3" fill="#d97706" class="sq" style="animation-delay:0.36s"/><rect x="180" y="152" width="54" height="14" rx="3" fill="#d97706" class="sq" style="animation-delay:0.41s"/><rect x="180" y="134" width="54" height="14" rx="3" fill="#d97706" class="sq" style="animation-delay:0.46s"/><rect x="180" y="116" width="54" height="14" rx="3" fill="#d97706" class="sq" style="animation-delay:0.51s"/><rect x="180" y="98" width="54" height="14" rx="3" fill="#e2e8f0" class="" style="animation-delay:0.56s"/><rect x="180" y="80" width="54" height="14" rx="3" fill="#e2e8f0" class="" style="animation-delay:0.61s"/>
-        <text x="207" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" class="mono">40</text>
+        <text x="207" y="108" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" class="mono">41</text>
         <text x="207" y="226" text-anchor="middle" font-size="11.5" fill="#475569" class="mono">repos</text>
       </g>
 <g>
