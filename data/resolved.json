@@ -6,8 +6,8 @@
     "location": "Tirupathur, Tamilnadu, India",
     "publicRepos": 41,
     "totalStars": 1,
-    "totalContribs": 2201,
-    "currentStreak": 0,
+    "totalContribs": 2205,
+    "currentStreak": 1,
     "longestStreak": 50,
     "prs": 54,
     "issues": 0,
@@ -23,14 +23,14 @@
         "colorKey": "blue"
       },
       {
-        "name": "HTML",
-        "pct": 7,
-        "colorKey": "redBright"
-      },
-      {
         "name": "CSS",
         "pct": 7,
         "colorKey": "blue"
+      },
+      {
+        "name": "HTML",
+        "pct": 7,
+        "colorKey": "redBright"
       }
     ],
     "projects": [
@@ -1523,6 +1523,10 @@
       {
         "date": "2026-12-28",
         "level": 0
+      },
+      {
+        "date": "2026-12-29",
+        "level": 1
       }
     ]
   },
