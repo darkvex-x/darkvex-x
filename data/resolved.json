@@ -4,33 +4,33 @@
     "displayName": "ELAYARAJA",
     "subtitle": "Full stack developer · CS student at Kalvium",
     "location": "Tirupathur, Tamilnadu, India",
-    "publicRepos": 41,
-    "totalStars": 1,
-    "totalContribs": 2206,
-    "currentStreak": 2,
+    "publicRepos": 42,
+    "totalStars": 2,
+    "totalContribs": 2208,
+    "currentStreak": 3,
     "longestStreak": 50,
     "prs": 54,
     "issues": 0,
     "languages": [
       {
         "name": "JavaScript",
-        "pct": 66,
+        "pct": 69,
         "colorKey": "yellow"
       },
       {
         "name": "TypeScript",
-        "pct": 20,
+        "pct": 19,
         "colorKey": "blue"
+      },
+      {
+        "name": "Rust",
+        "pct": 6,
+        "colorKey": "redBright"
       },
       {
         "name": "CSS",
-        "pct": 7,
+        "pct": 6,
         "colorKey": "blue"
-      },
-      {
-        "name": "HTML",
-        "pct": 7,
-        "colorKey": "redBright"
       }
     ],
     "projects": [
@@ -1530,6 +1530,10 @@
       },
       {
         "date": "2026-12-30",
+        "level": 1
+      },
+      {
+        "date": "2026-12-31",
         "level": 1
       }
     ]
