@@ -6,31 +6,31 @@
     "location": "Tirupathur, Tamilnadu, India",
     "publicRepos": 42,
     "totalStars": 2,
-    "totalContribs": 2208,
-    "currentStreak": 3,
+    "totalContribs": 2211,
+    "currentStreak": 1,
     "longestStreak": 50,
     "prs": 54,
     "issues": 0,
     "languages": [
       {
         "name": "JavaScript",
-        "pct": 69,
+        "pct": 63,
         "colorKey": "yellow"
       },
       {
         "name": "TypeScript",
-        "pct": 19,
+        "pct": 25,
         "colorKey": "blue"
-      },
-      {
-        "name": "Rust",
-        "pct": 6,
-        "colorKey": "redBright"
       },
       {
         "name": "CSS",
         "pct": 6,
         "colorKey": "blue"
+      },
+      {
+        "name": "HTML",
+        "pct": 6,
+        "colorKey": "redBright"
       }
     ],
     "projects": [
@@ -1539,6 +1539,10 @@
       {
         "date": "2027-01-01",
         "level": 0
+      },
+      {
+        "date": "2027-01-02",
+        "level": 1
       }
     ]
   },
